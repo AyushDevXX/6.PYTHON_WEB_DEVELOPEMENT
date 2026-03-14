@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Flask Mysql</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h2>Welcome to Dashboard Page</h2>
+  {% if user %}
+  <p>user information</p>
+  <ul>
+    <li>id : {{user[0]}}</li>
+    <li>name : {{user[1]}}</li>
+    <li>email : {{user[2]}}</li>
+  </ul>
+  {% endif %}
+  <div class="btn btn-dark">
+    <a href="/logout">logout</a>
+  </div>
+</div>
+
+</body>
+</html>
